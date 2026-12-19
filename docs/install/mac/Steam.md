@@ -20,11 +20,11 @@ This guide requires that you own _Among Us_ on [**Steam**](https://store.steampo
 
 > **1.** In PortkingKit, go to **Sources > Steam** and search for/install Among Us.
 >
-> **2.** Once it’s installed, launch it once and make sure you’re able to sign into your account successfully, then you can close it again. (If needed, you can go back to PortingKit and click Force Close.).
+> **2.** Once it’s installed, launch it once and make sure you’re able to sign in to your account successfully, then you can close it again. (If needed, you can go back to PortingKit and click Force Close.).
 >
 > **3.** Go to the Settings for the Among Us instance and select **Wine Configuration**. Select “Libraries” and add `winhttp` in the new override section, then click Apply.
 >
-> **4.** Download the latest [**x64-Steam-Epic-MsStore.zip**](https://github.com/AU-Avengers/TOU-Mira/releases/latest) folder for Town of Us: Mira.
+> **4.** Download the latest [**TouMira-64-Release.zip**](https://github.com/AU-Avengers/TOU-Mira/releases/latest) folder for Town of Us: Mira.
 >
 > **5.** In the **Settings** for the Among Us instance, click **Open C: Drive** and follow this path:
 >
