@@ -16,11 +16,11 @@ This guide requires that you own _Among Us_ on [**Epic Games**](https://store.ep
 
 ### Mod Installation
 
-> **1.** Download the latest [**x64-Steam-Epic-MsStore.zip**](https://github.com/AU-Avengers/TOU-Mira/releases/latest) folder of Town of Us: Mira.
+> **1.** Download the latest [**TouMira-64-Release.zip**](https://github.com/AU-Avengers/TOU-Mira/releases/latest) folder for Town of Us: Mira.
 >
 > **2.** On Heroic Games Launcher, in the **Wine Manager** tab, make sure that you have `Wine-GE-Latest` installed.
 >
-> **3.** On the Library tab, right-click Among Us and click **Details**. This should show you a page with `Install Path:` on the right-hand side. Click that and it will open the installation folder for your game.
+> **3.** On the Library tab, right-click Among Us and click **Details**. This should show you a page with `Install Path:` on the right-hand side. Click that, and it will open the installation folder for your game.
 >
 > **4.** Extract the contents of the .zip folder you downloaded and open it. Copy all the contents (two folders and five files) and paste them into the main Among Us folder. It should look like this example:
 >
