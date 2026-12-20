@@ -33,6 +33,29 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ---
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/KillButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Injustice</strong><p>Shoot a non-killing Crewmate as an Egotist Officer or Sheriff.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ## Options
 
 | Option                                       |                                                 Description                                                 |    Type    | Default |     Range      |
