@@ -14,5 +14,5 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 #### **Alignment:** Neutral Evil
 
-After collecting enough souls, the [**Soul Collector**](/docs/roles/neutral/evil/Soul Collector) transforms into **Death**. To win, Death must survive until the end of one meeting following their transformation.
+After collecting enough souls, the  [**Soul Collector**](/docs/roles/neutral/evil/soulcollector) transforms into **Death**. To win, Death must survive until the end of one meeting following their transformation.
 
