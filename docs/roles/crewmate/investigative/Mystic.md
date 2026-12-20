@@ -53,7 +53,7 @@ As the Mystic, every death is a clue. Pay attention to the direction and timing 
   <tbody>
     <tr class="ach-rare">
       <td>
-        <img src={useBaseUrl('/img/CrewButtons/InspectButton.png')} alt="Icon" style={{width:100}} />
+        <img src={useBaseUrl('/img/Achievements/SixthSense.png')} alt="Icon" style={{width:100}} />
       </td>
       <td><strong>Sixth Sense</strong><p>Report a body within 15 seconds of sensing its death as Mystic.</p></td>
     </tr>

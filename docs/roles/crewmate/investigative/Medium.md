@@ -59,7 +59,7 @@ While Mediating, pay close attention to how ghosts move and who they seem intere
   <tbody>
     <tr>
       <td>
-        <img src={useBaseUrl('/img/CrewButtons/MediateButton.png')} alt="Icon" style={{width:100}} />
+        <img src={useBaseUrl('/img/Achievements/Purgatory.png')} alt="Icon" style={{width:100}} />
       </td>
       <td><strong>Purgatory</strong><p>Die while Mediating.</p></td>
     </tr>

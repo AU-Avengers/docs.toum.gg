@@ -45,6 +45,35 @@ All Killers are alerted to a revive attempt — watch out for players that move 
 | :--------------------------------------------------------------------------------------------: | :--------: | :-------------------------------------: | :----------------: |
 | <img src={useBaseUrl('/img/CrewButtons/ReviveButton.png')} alt="Button" style={{width: 50}} /> | **Revive** | Revive a group of dead bodies near you. | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/ReviveButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Mass Resurrection</strong><p>Revive 2 or more players with a single Revive.</p></td>
+    </tr>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/ReviveButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Lost Cause</strong><p>Revive a player, only for them to die again.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ## Options
 
 |   Option    |                           Description                           |  Type  |     Default     |                   Range                    |

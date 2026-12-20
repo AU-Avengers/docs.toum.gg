@@ -46,6 +46,35 @@ Barriers are most effective on players who are likely to be targeted or holding 
 | <img src={useBaseUrl('/img/CrewButtons/BarrierButton.png')} alt="Button" style={{width: 50}} /> | **Barrier** |                              Prevent a Crewmate from being interacted with.                               | Player Interaction |
 | <img src={useBaseUrl('/img/CrewButtons/CleanseButton.png')} alt="Button" style={{width: 50}} /> | **Cleanse** | Remove all negative effects on a player, e.g., Douse, Hack, Infect, Blackmail, Blind, Flash, and Hypnosis. | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/CleanseButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Exorcist</strong><p>Cleanse a Spellslinger's hex off a player.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/HowDidWeGetHere.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>How did we get here?</strong><p>Cleanse a player with 3 or more status effects.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ## Options
 
 | Option                          |                           Description                           |  Type   | Default |                    Range                     |

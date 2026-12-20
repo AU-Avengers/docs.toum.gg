@@ -63,7 +63,7 @@ As the Aurial, you benefit most from being near groups of players to identify wh
     </tr>
     <tr>
       <td>
-        <img src={useBaseUrl('/img/Achievements/ForceBeWithYou.png')} alt="Icon" style={{width:100}} />
+        <img src={useBaseUrl('/img/Achievements/StrangerDanger.png')} alt="Icon" style={{width:100}} />
       </td>
       <td><strong>Stranger Danger</strong><p>Sense a kill happen within your uncolored radius.</p></td>
     </tr>

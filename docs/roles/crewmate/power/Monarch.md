@@ -65,7 +65,7 @@ Choose your knights carefully! Try to **Knight** players you think are definitel
     </tr>
     <tr class="ach-rare">
       <td>
-        <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Icon" style={{width:100}} />
+        <img src={useBaseUrl('/img/Achievements/FallenKnights.png')} alt="Icon" style={{width:100}} />
       </td>
       <td><strong>Fallen Knights</strong><p>Win and survive after all of your Knights have died.</p></td>
     </tr>
@@ -87,7 +87,7 @@ Choose your knights carefully! Try to **Knight** players you think are definitel
   <tbody>
     <tr class="ach-rare">
       <td>
-        <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Icon" style={{width:100}} />
+        <img src={useBaseUrl('/img/Achievements/FallenKnights.png')} alt="Icon" style={{width:100}} />
       </td>
       <td><strong>Boston Tea Party</strong><p>Get voted out by your own Knight.</p></td>
     </tr>
