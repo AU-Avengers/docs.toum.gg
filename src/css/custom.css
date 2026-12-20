@@ -21,7 +21,7 @@
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
+[data-theme=dark] {
   --ifm-color-primary: #e64747;
   --ifm-color-primary-dark: #e22d2d;
   --ifm-color-primary-darker: #e11f1f;
@@ -120,6 +120,30 @@ hr {
   margin: 1.5em 0;
 }
 
+.centered-txt {
+    textAlign:center;
+}
+
+.ach-rare {
+    background-color:rgba(30,64,175,0.12);
+}
+.markdown table tr.ach-rare > td {
+    background-color: rgba(30, 64, 175, 0.25);
+}
+
+.ach-epic {
+    background-color:rgba(126,34,206,0.12);
+}
+.markdown table tr.ach-epic > td {
+    background-color: rgba(126, 34, 206, 0.25);
+}
+
+.ach-legendary {
+    background-color:rgba(202,138,4,0.12);
+}
+.markdown table tr.ach-legendary > td {
+    background-color: rgba(202, 138, 4, 0.25);
+}
 
 .role-header {
   display: flex;

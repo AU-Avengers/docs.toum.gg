@@ -24,38 +24,35 @@ The **Soul Collector** reaps players to eventually collect their souls and becom
 |    <img src={useBaseUrl('/img/NeutButtons/CollectButton.png')} alt="Button" style={{width: 50}} />    | **Collect** |        Collect the soul from a dead body if they were previously reaped. |    Player Interaction     |
 | <img src={useBaseUrl('/img/NeutButtons/ReaperVentButton.png')} alt="Button" style={{width: 50}} /> | **Vent** | If enabled, the Soul Collector can vent. | Basic Ability (if enabled) |
 
+### All Achievements
 <details>
-<summary>Achievements</summary>
+<summary>Main Achievements</summary>
 
 <table>
   <thead>
-    <tr>
-      <th style={{textAlign:'center'}}>Icon</th>
-      <th style={{textAlign:'center'}}>Achievement</th>
-      <th style={{textAlign:'center'}}>Description</th>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
     </tr>
   </thead>
   <tbody>
-    <tr style={{backgroundColor:'rgba(30,64,175,0.12)'}}>
-      <td style={{textAlign:'center'}}>
-        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Death Wish" style={{width:50}} />
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Death Wish" style={{width:100}} />
       </td>
-      <td style={{textAlign:'center'}}><strong>Death Wish</strong></td>
-      <td style={{textAlign:'center'}}>Reap at least 3 players at once in the first round.</td>
+      <td><strong>Death Wish</strong><p>Reap at least 3 players at once in the first round.</p></td>
     </tr>
-    <tr style={{backgroundColor:'rgba(30,64,175,0.12)'}}>
-      <td style={{textAlign:'center'}}>
-        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Early Harvest" style={{width:50}} />
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Early Harvest" style={{width:100}} />
       </td>
-      <td style={{textAlign:'center'}}><strong>Early Harvest</strong></td>
-      <td style={{textAlign:'center'}}>Reap all players at once before or on round 3.</td>
+      <td><strong>Early Harvest</strong><p>Reap all players at once before or on round 3.</p></td>
     </tr>
-    <tr style={{backgroundColor:'rgba(126,34,206,0.12)'}}>
-      <td style={{textAlign:'center'}}>
-        <img src={useBaseUrl('/img/Achievements/Gravedigger.png')} alt="Gravedigger" style={{width:50}} />
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/Gravedigger.png')} alt="Gravedigger" style={{width:100}} />
       </td>
-      <td style={{textAlign:'center'}}><strong>Gravedigger</strong></td>
-      <td style={{textAlign:'center'}}>Manually collect at least 2 souls in a single round.</td>
+      <td><strong>Gravedigger</strong><p>Manually collect at least 2 souls in a single round.</p></td>
     </tr>
   </tbody>
 </table>
@@ -65,21 +62,19 @@ The **Soul Collector** reaps players to eventually collect their souls and becom
 <details>
 <summary>Hidden Achievements</summary>
 
-<table>
+<table class="centered-txt">
   <thead>
     <tr>
-      <th style={{textAlign:'center'}}>Icon</th>
-      <th style={{textAlign:'center'}}>Achievement</th>
-      <th style={{textAlign:'center'}}>Description</th>
+      <th>Icon</th>
+      <th>Achievement</th>
     </tr>
   </thead>
   <tbody>
-    <tr style={{backgroundColor:'rgba(202,138,4,0.12)'}}>
-      <td style={{textAlign:'center'}}>
-        <img src={useBaseUrl('/img/Achievements/TheFinalCountdown.png')} alt="The Final Countdown" style={{width:50}} />
+    <tr class="ach-legendary">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/TheFinalCountdown.png')} alt="The Final Countdown" style={{width:100}} />
       </td>
-      <td style={{textAlign:'center'}}><strong>The Final Countdown</strong></td>
-      <td style={{textAlign:'center'}}>Win as Death within 3 rounds.</td>
+      <td><strong>The Final Countdown</strong><p>Win as Death within 3 rounds.</p></td>
     </tr>
   </tbody>
 </table>
