@@ -45,6 +45,29 @@ At the end of a round, any unused bullets will be discarded (unless loaded withi
 | <img src={useBaseUrl('/img/CrewButtons/OfficerLoadButton.png')} alt="Button" style={{width: 50}} />  | **Load**  |                                Load a bullet into your gun, allowing you to shoot.                                | Player Interaction |
 | <img src={useBaseUrl('/img/CrewButtons/OfficerShootButton.png')} alt="Button" style={{width: 50}} /> | **Shoot** | Shoot a player to kill them. If the player is considered "innocent," then you will put away your gun temporarily. | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/OfficerShootButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Time Cop</strong><p>Shoot your killer after being brought back by the Time Lord.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                          |                                          Description                                          |  Type   | Default |    Range     |

@@ -47,6 +47,41 @@ Information is your best friend! The more you know, the better chance you have a
 | :--------------------------------------------------------------------------------------: | :-------: | :-------------------: | :----------------------: |
 | <img src={useBaseUrl('/img/OtherButtons/Guess.png')} alt="Button" style={{width: 50}} /> | **Guess** | Guess a player's role | Targeted Meeting Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/Guess.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Double Tap</strong><p>Correctly guess 2 players in a single meeting as Vigilante.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/Guess.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Shot In The Dark</strong><p>Correctly guess a player after losing all of your safe shots.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/Guess.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>The Dark Knight</strong><p>Correctly guess 3 players in a single game.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                               | Description                                                        |  Type  | Default |    Range     |

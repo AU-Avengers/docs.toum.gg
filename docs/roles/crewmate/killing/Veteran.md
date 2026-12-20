@@ -46,6 +46,41 @@ Saving your alerts for moments when you are more vulnerable, or during sabotages
 | :-------------------------------------------------------------------------------------------: | :-------: | :-------------------------------------------------------------------------: | :-----------: |
 | <img src={useBaseUrl('/img/CrewButtons/AlertButton.png')} alt="Button" style={{width: 50}} /> | **Alert** | While Alerted, you will kill anybody that interacts with you (good or bad). | Basic Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/AlertButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Too Close For Comfort</strong><p>Kill 2 players during a single Alert.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/AlertButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Bloodshed</strong><p>Kill 4 or more evils in a single game while on Alert.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/AlertButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Go Fetch</strong><p>Kill a Werewolf while on Alert.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                              | Description                                                                     |  Type   | Default |    Range     |

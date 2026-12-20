@@ -46,6 +46,41 @@ It can be tempting to want to immediately kill anybody that triggers your alert,
 |   <img src={useBaseUrl('/img/CrewButtons/StalkButton.png')} alt="Button" style={{width: 50}} />    | **Stalk** | Stalk any player of your choosing. If they use any ability while stalked, they’re added to the Hunter's hitlist and can be killed. | Player Interaction |
 | <img src={useBaseUrl('/img/CrewButtons/HunterKillButton.png')} alt="Button" style={{width: 50}} /> | **Kill**  |                                        Kill any player that has been added to your hitlist.                                        | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/StalkButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Become the Hunted</strong><p>Get killed by the player you were stalking.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/HunterKillButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Punisher</strong><p>Kill an evil with Retribution.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/HunterKillButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Hunting Season</strong><p>Kill 3 stalked players in a single game.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                  |                                      Description                                       |  Type   |    Default    |            Range             |

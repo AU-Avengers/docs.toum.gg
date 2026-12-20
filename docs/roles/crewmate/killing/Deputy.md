@@ -48,6 +48,35 @@ Try to **camp** players that you believe are likely to be targeted, such as conf
 | <img src={useBaseUrl('/img/CrewButtons/CampButton.png')} alt="Button" style={{width: 50}} /> | **Camp**  |            Camp a player to be alerted once they die. After their death, you may attempt to shoot the killer in the next meeting.             |    Player Interaction     |
 |   <img src={useBaseUrl('/img/OtherButtons/Shoot.png')} alt="Button" style={{width: 50}} />   | **Shoot** | If your shot is successful, in which the player selected is the killer and isn't invincible, the killer dies. Otherwise, nothing will happen. | Targeted Meeting Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/OfficerLoadButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Sharpshooter</strong><p>Blast a player within 30 seconds of a meeting.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/Shoot.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>This Town Ain't Big Enough</strong><p>Blast an Assassin.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                 |                                             Description                                             |  Type  |    Default    |                  Range                   |

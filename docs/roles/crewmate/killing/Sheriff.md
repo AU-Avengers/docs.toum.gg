@@ -44,6 +44,35 @@ As the Sheriff, you need to be on the lookout for suspicious behaviour. Watch ou
 | :--------------------------------------------------------------------------------------------------: | :-------: | :---------------------------------------------------------------------------------------------------------------: | :----------------: |
 | <img src={useBaseUrl('/img/CrewButtons/SheriffShootButton.png')} alt="Button" style={{width: 50}} /> | **Shoot** | Shoot a player to kill them, misfiring if they aren't a Impostor or one of the other selected shootable factions. | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/SheriffShootButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Avenger</strong><p>Shoot the killer of a player who died near you.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/SheriffShootButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Justice Served</strong><p>Shoot the killer of a body you reported.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                          | Description                                                             |  Type   | Default |                    Range                     |
