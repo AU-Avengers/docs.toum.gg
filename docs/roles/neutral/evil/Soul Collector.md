@@ -24,6 +24,68 @@ The **Soul Collector** reaps players to eventually collect their souls and becom
 |    <img src={useBaseUrl('/img/NeutButtons/CollectButton.png')} alt="Button" style={{width: 50}} />    | **Collect** |        Collect the soul from a dead body if they were previously reaped. |    Player Interaction     |
 | <img src={useBaseUrl('/img/NeutButtons/ReaperVentButton.png')} alt="Button" style={{width: 50}} /> | **Vent** | If enabled, the Soul Collector can vent. | Basic Ability (if enabled) |
 
+<details>
+<summary>Achievements</summary>
+
+<table>
+  <thead>
+    <tr>
+      <th style={{textAlign:'center'}}>Icon</th>
+      <th style={{textAlign:'center'}}>Achievement</th>
+      <th style={{textAlign:'center'}}>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style={{backgroundColor:'rgba(30,64,175,0.12)'}}>
+      <td style={{textAlign:'center'}}>
+        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Death Wish" style={{width:50}} />
+      </td>
+      <td style={{textAlign:'center'}}><strong>Death Wish</strong></td>
+      <td style={{textAlign:'center'}}>Reap at least 3 players at once in the first round.</td>
+    </tr>
+    <tr style={{backgroundColor:'rgba(30,64,175,0.12)'}}>
+      <td style={{textAlign:'center'}}>
+        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Early Harvest" style={{width:50}} />
+      </td>
+      <td style={{textAlign:'center'}}><strong>Early Harvest</strong></td>
+      <td style={{textAlign:'center'}}>Reap all players at once before or on round 3.</td>
+    </tr>
+    <tr style={{backgroundColor:'rgba(126,34,206,0.12)'}}>
+      <td style={{textAlign:'center'}}>
+        <img src={useBaseUrl('/img/Achievements/Gravedigger.png')} alt="Gravedigger" style={{width:50}} />
+      </td>
+      <td style={{textAlign:'center'}}><strong>Gravedigger</strong></td>
+      <td style={{textAlign:'center'}}>Manually collect at least 2 souls in a single round.</td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+<details>
+<summary>Hidden Achievements</summary>
+
+<table>
+  <thead>
+    <tr>
+      <th style={{textAlign:'center'}}>Icon</th>
+      <th style={{textAlign:'center'}}>Achievement</th>
+      <th style={{textAlign:'center'}}>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style={{backgroundColor:'rgba(202,138,4,0.12)'}}>
+      <td style={{textAlign:'center'}}>
+        <img src={useBaseUrl('/img/Achievements/TheFinalCountdown.png')} alt="The Final Countdown" style={{width:50}} />
+      </td>
+      <td style={{textAlign:'center'}}><strong>The Final Countdown</strong></td>
+      <td style={{textAlign:'center'}}>Win as Death within 3 rounds.</td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                  | Description                                     |  Type   | Default |    Range     |
