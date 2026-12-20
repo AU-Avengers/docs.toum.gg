@@ -14,7 +14,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 #### **Alignment:** Neutral Evil
 
-The **Soul Collector** reaps players to eventually collect their souls and become **Death**. Passive Souls (if enabled) are handed out with living players being reaped. Upon getting all the required souls, Death is announced and must survive the meeting to win.
+The **Soul Collector** reaps players to eventually collect their souls and become [**Death**](/docs/roles/neutral/evil/death). Passive Souls (if enabled) are handed out with living players being reaped. Upon getting all the required souls, Death is announced and must survive the meeting to win.
 
 ### Abilities
 
