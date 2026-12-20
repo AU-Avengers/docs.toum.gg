@@ -12,7 +12,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 <div className="role-header">
    <img
     className="role-banner"
-    src="https://raw.githubusercontent.com/AU-Avengers/TownOfUs-Mira-Unity/master/Assets/TOU-Mira/Sprites/RoleBanners/InvestigatorBanner.png" />
+    src={useBaseUrl('/img/RoleBanners/InvestigatorBanner.png')} />
 
   <div className="role-info">
     <div className="role-tagline">
