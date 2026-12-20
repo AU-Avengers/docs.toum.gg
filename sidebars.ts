@@ -298,9 +298,11 @@ const sidebars: SidebarsConfig = {
           },
           items:
           [
+            'roles/neutral/evil/Death',
             'roles/neutral/evil/Doomsayer',
             'roles/neutral/evil/Executioner',
             'roles/neutral/evil/Jester',
+            'roles/neutral/evil/Soul Collector',
           ]
         },
         {
