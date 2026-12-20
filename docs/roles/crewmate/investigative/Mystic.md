@@ -39,6 +39,35 @@ As the Mystic, every death is a clue. Pay attention to the direction and timing 
 
 ---
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/InspectButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Sixth Sense</strong><p>Report a body within 15 seconds of sensing its death as Mystic.</p></td>
+    </tr>
+    <tr>
+      <td class="ach-rare">
+        <img src={useBaseUrl('/img/CrewButtons/InspectButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Last Crew Standing</strong><p>Have the game end right after sensing a death.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option            |                              Description                              |  Type   | Default |    Range     |

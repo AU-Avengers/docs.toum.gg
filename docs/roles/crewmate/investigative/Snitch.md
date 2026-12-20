@@ -42,6 +42,63 @@ Completing tasks quickly is important, but staying alive is even more vital. Pri
 
 ---
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/RevealClean.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Spotlight</strong><p>Reveal the Impostors as Snitch and have one ejected in the very next meeting.</p></td>
+    </tr>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/RevealClean.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Too Slow</strong><p>Die after being revealed to the evils.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+<details>
+<summary>Hidden Achievements</summary>
+
+<table class="centered-txt">
+  <thead>
+    <tr>
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/RevealClean.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Dead Tell No Tales</strong><p>Finish your tasks only to reveal dead players.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/ImpButtons/BlackmailButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>See Something, Say Nothing</strong><p>Get blackmailed in the meeting right after revealing the Impostors.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                            |                                                  Description                                                   |  Type  | Default |    Range     |

@@ -45,6 +45,29 @@ Place your traps in high-traffic areas, such as the meeting area, Dropship, Deco
 | -------------------------------------------------------------------------------------------- | :------: | :-------------------------------------------------------------------------------------------------: | :--------: |
 | <img src={useBaseUrl('/img/CrewButtons/TrapButton.png')} alt="Button" style={{width: 50}} /> | **Trap** | Places down a trap that detects and stores the roles of people within its range after a few seconds | Targetless |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/TrapButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Role Collector</strong><p>Identify 5 or more roles from your traps in a single round.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                           |                                                Description                                                |    Type    | Default |    Range     |

@@ -51,6 +51,29 @@ Tracking every player can quickly become overwhelming—prioritise tracking play
 | --------------------------------------------------------------------------------------------- | :-------: | :----------------------------------------------------------------------------------------------------------------------------: | :----------------: |
 | <img src={useBaseUrl('/img/CrewButtons/TrackButton.png')} alt="Button" style={{width: 50}} /> | **Track** | Places a tracker (ping) on a player, making it so that the player's location is visible to the Tracker, updating periodically. | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/TrackButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Hyperfocused</strong><p>Keep track of more than 5 players at once.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                |                                 Description                                  |  Type   | Default |    Range     |

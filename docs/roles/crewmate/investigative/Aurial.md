@@ -43,6 +43,35 @@ As the Aurial, you benefit most from being near groups of players to identify wh
 
 ---
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/ForceBeWithYou.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Force Be With You</strong><p>Sense 5 abilities being used in your radius throughout a game.</p></td>
+    </tr>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/Achievements/ForceBeWithYou.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Stranger Danger</strong><p>Sense a kill happen within your uncolored radius.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option               |                  Description                  |    Type    | Default |  Range   |

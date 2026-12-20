@@ -41,6 +41,29 @@ To avoid trouble heading your way, you should prioritize long tasks first, and t
 
 ---
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/RevealClean.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Poltergeist</strong><p>Reveal the evils as Haunter.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                      |                                                         Description                                                         |  Type  | Default  |              Range              |

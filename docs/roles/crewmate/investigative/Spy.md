@@ -47,6 +47,29 @@ If you have access to the portable table, charge it up by doing tasks to use it.
 | ---------------------------------------------------------------------------------------------- | :-------: | :-------------------------------------------------------------: | :--: |
 | <img src={useBaseUrl('/img/OtherButtons/AdminButton.png')} alt="Button" style={{width: 50}} /> | **Admin** | Opens up the admin table for a set total duration between uses. | Menu |
 
+### All Achievements
+<details>
+<summary>Hidden Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/AdminButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Off-The-Glock</strong><p>Die while using the Admin Table.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                            |                                      Description                                       |  Type   |     Default     |                   Range                    |

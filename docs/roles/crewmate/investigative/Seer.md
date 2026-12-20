@@ -38,6 +38,35 @@ As the Seer, compare players who have given each other alibis to build a reliabl
 
 ---
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/SeerButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Town of Hatred</strong><p>Find three unique pairs of enemies in a single game.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/SeerButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Role Twins</strong><p>Compare two non-Crewmates who share a role or alignment and find them to be friends.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Role Settings
 
 | Option                                         | Description                                                                   |  Type   | Default |    Range     |

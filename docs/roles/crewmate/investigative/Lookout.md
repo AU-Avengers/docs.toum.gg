@@ -45,6 +45,35 @@ Watch players who are likely to attract attention, such as confirmed Crew, impor
 | :-------------------------------------------------------------------------------------------: | :-------: | :--------------------------------------------------------------------------------------------------------------: | :----------------: |
 | <img src={useBaseUrl('/img/CrewButtons/WatchButton.png')} alt="Button" style={{width: 50}} /> | **Watch** | Watch a player, or multiple. In the next meeting, you will know which roles interacted with each watched player. | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/WatchButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Search Party</strong><p>Watch 5 players interact with someone.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/WatchButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Paranormal Activity</strong><p>Watch someone die without interactions.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                 |                                                 Description                                                  |  Type   | Default |      Range      |

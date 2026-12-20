@@ -45,6 +45,35 @@ While Mediating, pay close attention to how ghosts move and who they seem intere
 | :---------------------------------------------------------------------------------------------: | :---------: | :-----------------------------------------------------------: | :-----------: |
 | <img src={useBaseUrl('/img/CrewButtons/MediateButton.png')} alt="Button" style={{width: 50}} /> | **Mediate** | Project your spirit outside your body for some time to uncover clues. Once time is up, return to your mortal flesh, and ghosts will disappear. | Basic Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/MediateButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Purgatory</strong><p>Die while Mediating.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/MediateButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Caught Ghostly Handed</strong><p>Watch a player die within your vision while Mediating.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                              |                               Description                               |  Type   |      Default      |                       Range                        |

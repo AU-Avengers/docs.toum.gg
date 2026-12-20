@@ -54,6 +54,35 @@ Try to visit crime scenes quickly before information becomes stale. If a body is
 | <img src={useBaseUrl('/img/CrewButtons/InspectButton.png')} alt="Button" style={{width: 50}} /> | **Inspect** |                        Inspect a crime to gain insight on who was nearby.                        | Crime Scene Interaction |
 | <img src={useBaseUrl('/img/CrewButtons/ExamineButton.png')} alt="Button" style={{width: 50}} /> | **Examine** | Examine a player to see if they were near one of the crime scenes that was investigated earlier. |   Player Interaction    |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/BloodyHands.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Bloody Hands</strong><p>Find a suspect on the first Examine attempt.</p></td>
+    </tr>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/Achievements/RightOnTime.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Right On Time</strong><p>Report a body quick enough to get the body's role / faction.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                  |                                Description                                |  Type   | Default |    Range     |

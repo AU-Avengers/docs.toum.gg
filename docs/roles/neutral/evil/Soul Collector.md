@@ -38,7 +38,7 @@ The **Soul Collector** reaps players to eventually collect their souls and becom
   <tbody>
     <tr class="ach-rare">
       <td>
-        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Death Wish" style={{width:100}} />
+        <img src={useBaseUrl('/img/Achievements/DeathWish.png')} alt="Icon" style={{width:100}} />
       </td>
       <td><strong>Death Wish</strong><p>Reap at least 3 players at once in the first round.</p></td>
     </tr>
