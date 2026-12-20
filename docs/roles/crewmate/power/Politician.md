@@ -46,6 +46,57 @@ Try to campaign those you know/think are definitely fellow Crewmates. Without th
 | <img src={useBaseUrl('/img/CrewButtons/CampaignButton.png')} alt="Button" style={{width: 50}} /> | **Campaign** |               Campaign a player.               |    Player Interaction    |
 |  <img src={useBaseUrl('/img/OtherButtons/RevealClean.png')} alt="Button" style={{width: 50}} />  |  **Reveal**  | Reveal yourself as the Mayor during a meeting. | Targeted Meeting Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Rigged Votes</strong><p>Get knighted as a revealed Mayor.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+<details>
+<summary>Hidden Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/CampaignButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Crewmates Unite</strong><p>Only campaign Crewmates, and then reveal.</p></td>
+    </tr>
+    <tr class="ach-legendary">
+      <td>
+        <img src={useBaseUrl('/img/Achievements/DeathByDemocracy.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Death By Democracy</strong><p>Reveal in a 1v1.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                               |                                                        Description                                                        |  Type   | Default |    Range     |

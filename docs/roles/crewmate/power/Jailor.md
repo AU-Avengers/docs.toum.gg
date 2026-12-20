@@ -46,6 +46,51 @@ While the aim is to execute evildoers, sometimes it's a good idea to jail fellow
 |  <img src={useBaseUrl('/img/CrewButtons/JailButton.png')} alt="Button" style={{width: 50}} />   |  **Jail**   |        Jail a player.        |    Player Interaction    |
 | <img src={useBaseUrl('/img/OtherButtons/ExecuteClean.png')} alt="Button" style={{width: 50}} /> | **Execute** | Execute the detained player. | Targeted Meeting Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/JailButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>No Chances</strong><p>Execute an Evil without talking to them.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+<details>
+<summary>Hidden Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/ExecuteClean.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>To Kill a God</strong><p>Attempt to execute a Horseman or invulnerable player.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                          | Description                                                               |  Type   | Default |    Range     |

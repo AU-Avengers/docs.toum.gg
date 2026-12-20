@@ -47,6 +47,35 @@ Pay close attention to voting patterns and interactions throughout each meeting.
 | :-------------------------------------------------------------------------------------------: | :------: | :----------------------------------------------------------------: | ------------------------ |
 | <img src={useBaseUrl('/img/OtherButtons/SwapActive.png')} alt="Button" style={{width: 50}} /> | **Swap** | Swaps the positions of two chosen players at the end of a meeting. | Targeted Meeting Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/SwapActive.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Switched Fate</strong><p>Swap the votes so an Impostor is ejected instead of a Crewmate.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/SwapActive.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Sike</strong><p>Get someone ejected by swapping the votes on yourself.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option          |                    Description                     |  Type  | Default |    Range     |

@@ -46,6 +46,41 @@ The Prosecutor may also die if they incorrectly prosecute a fellow Crewmate, so 
 | :-----------: | :------------------------------------------------------------------------------------------: | :----------------------: |
 | **Prosecute** | Exile any player of your choosing, throwing five votes on them and ignoring all other votes. | Targeted Meeting Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/ProsecuteSprite.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Open and Shut</strong><p>Prosecute an Impostor.</p></td>
+    </tr>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/OtherButtons/ProsecuteSprite.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Judgement Day</strong><p>End the game with a Prosecution.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/ProsecutorToggleSprite.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>The Final Say</strong><p>Prosecute two players in a single game.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                     |                                       Description                                        |  Type  | Default |    Range     |

@@ -45,6 +45,69 @@ Choose your knights carefully! Try to **Knight** players you think are definitel
 | :--------------------------------------------------------------------------------------------: | :--------: | :---------------------------------------------: | :----------------: |
 | <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Button" style={{width: 50}} /> | **Knight** | Knight a player and grant them additionl votes. | Player Interaction |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-epic">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Knight in Shining Armor</strong><p>Knight a Crewmate who then kills an Impostor or Neutral Killer.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Fallen Knights</strong><p>Win and survive after all of your Knights have died.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+<details>
+<summary>Hidden Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Boston Tea Party</strong><p>Get voted out by your own Knight.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/NeutButtons/JesterHauntButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Circus Performer</strong><p>Knight a Jester who goes on to win.</p></td>
+    </tr>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/KnightButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Your Majesty</strong><p>Get knighted by another Monarch.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                           | Description                                                                                                                                   |  Type   | Default |    Range     |

@@ -44,6 +44,29 @@ Once killers know a Time Lord is in play, they may be reluctant to kill on coold
 | :--------------------------------------------------------------------------------------------: | :--------: | :------------------------------: | ------------- |
 | <img src={useBaseUrl('/img/CrewButtons/RewindButton.png')} alt="Button" style={{width: 50}} /> | **Rewind** | Rewinds time for a set duration. | Basic Ability |
 
+### All Achievements
+<details>
+<summary>Main Achievements</summary>
+
+<table>
+  <thead>
+    <tr class="centered-txt">
+      <th>Icon</th>
+      <th>Achievement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="ach-rare">
+      <td>
+        <img src={useBaseUrl('/img/CrewButtons/RewindingButton.png')} alt="Icon" style={{width:100}} />
+      </td>
+      <td><strong>Undo</strong><p>Bring back 2 or more players with a single Rewind.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ### Options
 
 | Option                                     | Description                                                                                    |  Type   | Default |    Range     |
