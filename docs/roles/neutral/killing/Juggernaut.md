@@ -38,7 +38,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 |                                              Button                                              | Ability  |                Description                 |           Type            |
 | :----------------------------------------------------------------------------------------------: | :------: | :----------------------------------------: | :-----------------------: |
-| <img src={useBaseUrl('/img/NeutButtons/JuggKillButton.png')} alt="Button" style={{width: 50}} /> | **Kill** | Kill players to reduce your kill cooldown. |       Basic Ability       |
+| <img src={useBaseUrl('/img/NeutButtons/JuggKillStages.gif')} alt="Button" style={{width: 50}} /> | **Kill** | Kill players to reduce your kill cooldown. |       Basic Ability       |
 | <img src={useBaseUrl('/img/NeutButtons/JuggVentButton.png')} alt="Button" style={{width: 50}} /> | **Vent** |    If enabled, the Juggernaut can vent.    | Basic Ability, if enabled |
 
 ## Options

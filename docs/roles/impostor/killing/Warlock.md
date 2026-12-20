@@ -43,6 +43,14 @@ To unleash the fully-charged multi-kill, you have to _**keep pressing Kill**_. P
 
 ---
 
+## Abilities
+
+|                                              Button                                              | Ability  |                Description                 |           Type            |
+| :----------------------------------------------------------------------------------------------: | :------: | :----------------------------------------: | :-----------------------: |
+| <img src={useBaseUrl('/img/ImpButtons/WarlockBurstKill.gif')} alt="Button" style={{width: 50}} /> | **Kill** | Kill players like a normal Impostor, or wait to unleash a Burst Kill. |       Basic Ability       |
+
+---
+
 ## Options
 
 | Option                                         |                   Description                   |    Type    | Default |   Range    |
